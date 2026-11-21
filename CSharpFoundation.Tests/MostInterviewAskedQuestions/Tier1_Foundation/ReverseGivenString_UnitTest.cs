@@ -1,6 +1,6 @@
 ﻿using CSharpFoundation.PracticeProblems;
 
-namespace CSharpFoundation.Tests.MostInterviewAskedQuestions;
+namespace CSharpFoundation.Tests.MostInterviewAskedQuestions.Tier1_Foundation;
 
 public class ReverseGivenString_UnitTest
 {

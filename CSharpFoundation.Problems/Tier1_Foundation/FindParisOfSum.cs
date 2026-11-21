@@ -1,4 +1,4 @@
-﻿namespace CSharpFoundation.MostInterviewAskedQuestions
+﻿namespace CSharpFoundation.Problems.Tier_1
 {
     internal class FindParisOfSum
     {

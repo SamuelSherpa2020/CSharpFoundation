@@ -15,6 +15,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\CSharpFoundation.Problems\CSharpFoundation.Problems.csproj" />
     <ProjectReference Include="..\CSharpFoundation\CSharpFoundation.csproj" />
   </ItemGroup>
 

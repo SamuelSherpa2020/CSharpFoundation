@@ -1,9 +1,9 @@
-﻿using CSharpFoundation.MostInterviewAskedQuestions;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Text;
+using CSharpFoundation.Problems.Tier1_Foundation;
 
-namespace CSharpFoundation.Tests.MostInterviewAskedQuestions
+namespace CSharpFoundation.Tests.MostInterviewAskedQuestions.Tier1_Foundation
 {
     public class CheckPalindromeUnitTest
     {

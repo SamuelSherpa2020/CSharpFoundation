@@ -1,4 +1,4 @@
-﻿namespace CSharpFoundation.MostInterviewAskedQuestions
+﻿namespace CSharpFoundation.Problems.Tier1_Foundation
 {
     public static class CheckPalindrome
     {
